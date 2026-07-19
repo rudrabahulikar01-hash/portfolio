@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rudra Bahulikar | Portfolio</title>
+    <meta name="description" content="Personal portfolio of Rudra Sanjay Bahulikar, student of Computer Technology at S. E. S. Polytechnic, Solapur. Detail of skills, education, and projects.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Preloader Splash Screen -->
+    <div id="preloader" class="preloader">
+        <div class="preloader-content">
+            <div class="preloader-text-wrapper">
+                <span class="preloader-role" id="preloader-role">AI DEVELOPER</span>
+                <span class="preloader-name" id="preloader-name" style="display: none;">RUDRA<span>.</span></span>
+            </div>
+            <div class="preloader-progress"></div>
+        </div>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="bg-glow-1"></div>
+    <div class="bg-glow-2"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="logo">RB<span>.</span></div>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero-section">
+            <div class="hero-content reveal">
+                <div class="badge">Computer Technology Student</div>
+                <h1>Hi, I'm <span class="highlight">Rudra Bahulikar</span></h1>
+                <p class="hero-subtitle">Passionate about <span class="typing-text" id="typewriter"></span></p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">Get In Touch</a>
+                    <a href="#skills" class="btn btn-secondary">View My Skills</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper reveal delay-2">
+                <div class="image-border-glow">
+                    <img src="rudra.jpeg" alt="Rudra Sanjay Bahulikar" class="hero-profile-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section">
+            <h2 class="section-title reveal">About <span>Me</span></h2>
+            <div class="about-grid">
+                <div id="education" class="about-card card-education reveal delay-1">
+                    <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Education & Academic Path</h3>
+                    <p class="institute-name">S. E. S. Polytechnic, Solapur</p>
+                    <p class="course-detail">Diploma in Computer Technology</p>
+                    <div class="academic-timeline">
+                        <span class="timeline-badge">2nd Year Student</span>
+                    </div>
+                </div>
+                <div class="about-card card-info reveal delay-2">
+                    <div class="card-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                    <h3>Location & Background</h3>
+                    <p class="location-detail">Solapur, Maharashtra, India</p>
+                    <p class="location-desc">Studying core programming concepts and web engineering principles. Eager to solve challenging problems and build future-proof software solutions.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section">
+            <h2 class="section-title reveal">My <span>Skills</span></h2>
+            <div class="skills-grid">
+                <!-- Skill 1 -->
+                <div class="skill-card reveal delay-1">
+                    <div class="skill-icon c-lang"><i class="fa-solid fa-code"></i></div>
+                    <h3>C Programming</h3>
+                    <p>Foundation of programming logic, memory management, data structures, and algorithmic implementation.</p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-progress="85%"></div>
+                    </div>
+                </div>
+                <!-- Skill 2 -->
+                <div class="skill-card reveal delay-2">
+                    <div class="skill-icon web-design"><i class="fa-solid fa-laptop-code"></i></div>
+                    <h3>Web Page Designing</h3>
+                    <p>Crafting responsive layout architectures, rich user interfaces, custom styling, and interactive client-side web layouts.</p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-progress="90%"></div>
+                    </div>
+                </div>
+                <!-- Skill 3 -->
+                <div class="skill-card reveal delay-3">
+                    <div class="skill-icon fine-tuning"><i class="fa-solid fa-brain"></i></div>
+                    <h3>Model Fine-Tuning</h3>
+                    <p>QLoRA fine-tuning of local LLMs (Gemma) on consumer GPUs using Unsloth, optimized for constrained hardware and free-tier compute.</p>
+                    <div class="skill-bar-container">
+                        <div class="skill-bar" data-progress="80%"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects-section">
+            <h2 class="section-title reveal">Featured <span>Projects</span></h2>
+            <div class="projects-grid">
+                <!-- Project 1: AURA -->
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <div class="project-title-area">
+                            <span class="project-badge">Featured Project</span>
+                            <h3>AURA <span class="sparkle">✦</span></h3>
+                            <p class="project-tagline">PRODUCTIVITY ECOSYSTEM</p>
+                        </div>
+                    </div>
+                    <div class="project-body">
+                        <p class="project-desc">
+                            A unified platform combining project management, task automation, and real-time analytics to help teams ship faster and smarter. Designed to bring clarity to complexity.
+                        </p>
+                        
+                        <div class="project-tags">
+                            <span>Dashboard</span>
+                            <span>Tasks</span>
+                            <span>Analytics</span>
+                            <span>Team Collaboration</span>
+                            <span>SaaS</span>
+                            <span>Next.js 14</span>
+                        </div>
+
+                        <!-- Aura Ecosystem Map Layout -->
+                        <div class="ecosystem-container">
+                            <h4 class="ecosystem-title">AURA / ECOSYSTEM MAP</h4>
+                            <div class="ecosystem-grid">
+                                <div class="ecosystem-node node-projects">
+                                    <div class="node-header">PROJECTS</div>
+                                    <ul>
+                                        <li>Project Planning</li>
+                                        <li>Timeline Management</li>
+                                        <li>Resource Allocation</li>
+                                    </ul>
+                                </div>
+                                <div class="ecosystem-node node-tasks">
+                                    <div class="node-header">TASKS</div>
+                                    <ul>
+                                        <li>Create & Assign</li>
+                                        <li>Track Progress</li>
+                                    </ul>
+                                </div>
+                                <div class="ecosystem-node node-analytics">
+                                    <div class="node-header">ANALYTICS</div>
+                                    <ul>
+                                        <li>Real-time Data</li>
+                                        <li>Insights</li>
+                                    </ul>
+                                </div>
+                                <div class="ecosystem-node node-team">
+                                    <div class="node-header">TEAM</div>
+                                    <ul>
+                                        <li>Collaboration</li>
+                                        <li>Communication</li>
+                                    </ul>
+                                </div>
+                                <div class="ecosystem-node node-automation">
+                                    <div class="node-header">AUTOMATION</div>
+                                    <ul>
+                                        <li>Smart Workflows</li>
+                                        <li>Integrations</li>
+                                    </ul>
+                                </div>
+                                <div class="ecosystem-center">
+                                    <div class="center-glow"></div>
+                                    <span class="center-text">AURA CORE</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section">
+            <h2 class="section-title reveal">Let's <span>Connect</span></h2>
+            <div class="contact-container reveal">
+                <div class="contact-card">
+                    <h3>Get In Touch</h3>
+                    <p>Feel free to reach out for collaborations, project discussions, or academic inquiries.</p>
+                    <div class="social-links">
+                        <a href="mailto:rudrabahulikar@gmail.com" class="social-btn email-btn">
+                            <i class="fa-solid fa-envelope"></i> Email Me
+                        </a>
+                        <a href="https://www.linkedin.com" target="_blank" rel="noopener noreferrer" class="social-btn linkedin-btn">
+                            <i class="fa-brands fa-linkedin-in"></i> LinkedIn Profile
+                        </a>
+                        <a href="https://github.com/rudrabahulikar01-hash" target="_blank" rel="noopener noreferrer" class="social-btn github-btn">
+                            <i class="fa-brands fa-github"></i> GitHub Profile
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Rudra Sanjay Bahulikar. All rights reserved.</p>
+    </footer>
+
+    <!-- Chatbot Widget -->
+    <div id="chatbot-widget" class="chatbot-widget">
+        <!-- Chat Toggle Button -->
+        <button id="chatbot-toggle" class="chatbot-toggle" aria-label="Open Chatbot">
+            <i class="fa-solid fa-comments"></i>
+        </button>
+
+        <!-- Chat Window -->
+        <div id="chatbot-window" class="chatbot-window hidden">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar">
+                    <i class="fa-solid fa-robot"></i>
+                </div>
+                <div class="chatbot-info">
+                    <h4>Rudra's AI Assistant</h4>
+                    <span class="status-indicator">Online</span>
+                </div>
+                <button id="chatbot-clear" class="chatbot-clear" aria-label="Clear Chat" style="margin-right: 8px;">
+                    <i class="fa-solid fa-trash-can"></i>
+                </button>
+                <button id="chatbot-close" class="chatbot-close" aria-label="Close Chat">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            
+            <div id="chatbot-messages" class="chatbot-messages">
+                <div class="message bot-message">
+                    Hi! I'm Rudra's virtual assistant. Ask me anything about his skills, education, or projects!
+                </div>
+            </div>
+
+            <!-- Quick Suggestions -->
+            <div class="chatbot-suggestions">
+                <button class="suggestion-chip">About Rudra</button>
+                <button class="suggestion-chip">Skills</button>
+                <button class="suggestion-chip">Projects</button>
+                <button class="suggestion-chip">Contact</button>
+            </div>
+
+            <form id="chatbot-form" class="chatbot-input-area">
+                <input type="text" id="chatbot-input" placeholder="Type a message..." required autocomplete="off">
+                <button type="button" id="chatbot-mic-btn" class="chatbot-mic-btn" aria-label="Voice Input">
+                    <i class="fa-solid fa-microphone"></i>
+                </button>
+                <button type="submit" class="chatbot-send-btn" aria-label="Send Message">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Interactive Navigation and Scroll Animations Script -->
+    <script>
+        // Scroll Active Nav Link Highlight
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-links a');
+            let current = '';
+
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (pageYOffset >= sectionTop - 120) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href').substring(1) === current) {
+                    link.classList.add('active');
+                }
+            });
+        });
+
+        // Intersection Observer for Scroll Reveals
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('reveal-visible');
+                    
+                    // Animate skill bars if they are within this card
+                    const skillBar = entry.target.querySelector('.skill-bar');
+                    if (skillBar) {
+                        const targetWidth = skillBar.getAttribute('data-progress');
+                        skillBar.style.width = targetWidth;
+                    }
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.15
+        });
+
+        revealElements.forEach(el => revealObserver.observe(el));
+
+        // Typewriter Animation Script
+        const typewriterElement = document.getElementById('typewriter');
+        const words = ['C Programming.', 'Web Page Designing.', 'Software Development.', 'Problem Solving.'];
+        let wordIndex = 0;
+        let charIndex = 0;
+        let isDeleting = false;
+
+        function type() {
+            const currentWord = words[wordIndex];
+            if (isDeleting) {
+                typewriterElement.textContent = currentWord.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typewriterElement.textContent = currentWord.substring(0, charIndex + 1);
+                charIndex++;
+            }
+
+            let typeSpeed = isDeleting ? 40 : 100;
+
+            if (!isDeleting && charIndex === currentWord.length) {
+                typeSpeed = 1500; // Pause at end of word
+                isDeleting = true;
+            } else if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                wordIndex = (wordIndex + 1) % words.length;
+                typeSpeed = 500; // Pause before typing next word
+            }
+
+            setTimeout(type, typeSpeed);
+        }
+
+        // Initialize preloader and typewriter on load
+        window.addEventListener('DOMContentLoaded', () => {
+            const preloader = document.getElementById('preloader');
+            const preloaderRole = document.getElementById('preloader-role');
+            const preloaderName = document.getElementById('preloader-name');
+            
+            // Phase 1: Animate "AI Developer" role in
+            setTimeout(() => {
+                preloaderRole.classList.add('active');
+            }, 100);
+            
+            // Phase 2: Fade out role and fade in name "Rudra"
+            setTimeout(() => {
+                preloaderRole.classList.remove('active');
+                preloaderRole.classList.add('exit');
+                
+                setTimeout(() => {
+                    preloaderRole.style.display = 'none';
+                    preloaderName.style.display = 'block';
+                    // Trigger reflow to restart animation
+                    preloaderName.offsetHeight;
+                    preloaderName.classList.add('active');
+                }, 450);
+            }, 1300);
+
+            // Phase 3: Slide up the preloader screen
+            setTimeout(() => {
+                preloader.classList.add('fade-out');
+                setTimeout(() => {
+                    preloader.style.display = 'none';
+                }, 600); // matches CSS transition duration
+            }, 3200);
+
+            setTimeout(type, 3800); // Starts typewriter after the preloader fade out
+        });
+
+        // Chatbot Interactivity Script
+        const chatbotWidget = document.getElementById('chatbot-widget');
+        const chatbotToggle = document.getElementById('chatbot-toggle');
+        const chatbotWindow = document.getElementById('chatbot-window');
+        const chatbotClose = document.getElementById('chatbot-close');
+        const chatbotClear = document.getElementById('chatbot-clear');
+        const chatbotMessages = document.getElementById('chatbot-messages');
+        const chatbotForm = document.getElementById('chatbot-form');
+        const chatbotInput = document.getElementById('chatbot-input');
+        const chatbotMicBtn = document.getElementById('chatbot-mic-btn');
+        const suggestionChips = document.querySelectorAll('.suggestion-chip');
+
+        // Clear chat history
+        chatbotClear.addEventListener('click', () => {
+            chatbotMessages.innerHTML = `
+                <div class="message bot-message">
+                    Hi! I'm Rudra's virtual assistant. Ask me anything about his skills, education, or projects!
+                </div>
+            `;
+        });
+
+        // Speech Recognition Setup
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (SpeechRecognition) {
+            const recognition = new SpeechRecognition();
+            recognition.continuous = false;
+            recognition.lang = 'en-US';
+            recognition.interimResults = false;
+            recognition.maxAlternatives = 1;
+
+            chatbotMicBtn.addEventListener('click', () => {
+                if (chatbotMicBtn.classList.contains('listening')) {
+                    recognition.stop();
+                } else {
+                    recognition.start();
+                }
+            });
+
+            recognition.onstart = () => {
+                chatbotMicBtn.classList.add('listening');
+                chatbotMicBtn.innerHTML = '<i class="fa-solid fa-microphone-lines"></i>';
+                chatbotInput.placeholder = 'Listening...';
+            };
+
+            recognition.onend = () => {
+                chatbotMicBtn.classList.remove('listening');
+                chatbotMicBtn.innerHTML = '<i class="fa-solid fa-microphone"></i>';
+                chatbotInput.placeholder = 'Type a message...';
+            };
+
+            recognition.onresult = (event) => {
+                const speechResult = event.results[0][0].transcript;
+                chatbotInput.value = speechResult;
+                handleUserMessage(speechResult);
+                chatbotInput.value = '';
+            };
+
+            recognition.onerror = (event) => {
+                console.error('Speech recognition error: ', event.error);
+                chatbotMicBtn.classList.remove('listening');
+                chatbotMicBtn.innerHTML = '<i class="fa-solid fa-microphone"></i>';
+                chatbotInput.placeholder = 'Type a message...';
+            };
+        } else {
+            chatbotMicBtn.style.display = 'none';
+        }
+
+        // Toggle chatbot window
+        chatbotToggle.addEventListener('click', () => {
+            chatbotWindow.classList.toggle('hidden');
+            if (!chatbotWindow.classList.contains('hidden')) {
+                chatbotInput.focus();
+            }
+        });
+
+        chatbotClose.addEventListener('click', () => {
+            chatbotWindow.classList.add('hidden');
+        });
+
+        // Handle suggestion chips click
+        suggestionChips.forEach(chip => {
+            chip.addEventListener('click', () => {
+                handleUserMessage(chip.textContent);
+            });
+        });
+
+        // Form submission
+        chatbotForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            const message = chatbotInput.value.trim();
+            if (message) {
+                handleUserMessage(message);
+                chatbotInput.value = '';
+            }
+        });
+
+        function handleUserMessage(message) {
+            // Append user message
+            appendMessage(message, 'user-message');
+
+            // Show typing indicator
+            const typingIndicator = appendMessage('Typing...', 'bot-message typing-indicator');
+
+            // Generate reply after delay
+            setTimeout(() => {
+                typingIndicator.remove();
+                const reply = getBotReply(message);
+                appendMessage(reply, 'bot-message');
+                triggerScrollForQuery(message);
+            }, 800);
+        }
+
+        function triggerScrollForQuery(msg) {
+            const cleanMsg = msg.toLowerCase().trim();
+            let targetId = null;
+
+            if (cleanMsg.includes('project')) {
+                targetId = 'projects';
+            } else if (cleanMsg.includes('education') || cleanMsg.includes('academic') || cleanMsg.includes('school') || cleanMsg.includes('polytechnic')) {
+                targetId = 'education';
+            } else if (cleanMsg.includes('skill')) {
+                targetId = 'skills';
+            } else if (cleanMsg.includes('about') || cleanMsg.includes('who is') || cleanMsg.includes('rudra')) {
+                targetId = 'about';
+            } else if (cleanMsg.includes('contact') || cleanMsg.includes('email') || cleanMsg.includes('linkedin') || cleanMsg.includes('reach')) {
+                targetId = 'contact';
+            }
+
+            if (targetId) {
+                const element = document.getElementById(targetId);
+                if (element) {
+                    element.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+            }
+        }
+
+        function appendMessage(text, className) {
+            const messageEl = document.createElement('div');
+            messageEl.className = `message ${className}`;
+            messageEl.innerHTML = text.replace(/\n/g, '<br>');
+            chatbotMessages.appendChild(messageEl);
+            chatbotMessages.scrollTop = chatbotMessages.scrollHeight;
+            return messageEl;
+        }
+
+        function getBotReply(msg) {
+            const cleanMsg = msg.toLowerCase().trim();
+
+            if (cleanMsg.includes('about') || cleanMsg.includes('who is') || cleanMsg.includes('rudra')) {
+                return "Rudra Sanjay Bahulikar is a 2nd-year student pursuing a Diploma in Computer Technology at S. E. S. Polytechnic, Solapur. He has a strong interest in software engineering and web technologies.";
+            }
+            if (cleanMsg.includes('skill') || cleanMsg.includes('c programming') || cleanMsg.includes('web') || cleanMsg.includes('fine-tuning') || cleanMsg.includes('gemma')) {
+                return "Rudra's skills include:\n• <b>C Programming:</b> Core logic & algorithms.\n• <b>Web Page Designing:</b> Modern, responsive client-side UI layouts.\n• <b>Model Fine-Tuning:</b> QLoRA model fine-tuning (Gemma) using Unsloth on consumer GPUs.";
+            }
+            if (cleanMsg.includes('project') || cleanMsg.includes('aura') || cleanMsg.includes('work')) {
+                return "Rudra's featured project is <b>AURA</b>, a Productivity Ecosystem containing project planning tools, task management cards, analytics counters, and workflow automation.";
+            }
+            if (cleanMsg.includes('contact') || cleanMsg.includes('email') || cleanMsg.includes('linkedin') || cleanMsg.includes('github') || cleanMsg.includes('reach')) {
+                return "You can get in touch with Rudra via Email: <b>rudrabahulikar@gmail.com</b>, or check out his LinkedIn and GitHub (rudrabahulikar01-hash) profiles linked in the Connect section.";
+            }
+            if (cleanMsg.includes('hello') || cleanMsg.includes('hi') || cleanMsg.includes('hey') || cleanMsg.includes('greetings')) {
+                return "Hello! How can I help you learn more about Rudra's credentials and projects today?";
+            }
+
+            return "I'm not sure about that, but feel free to ask about Rudra's <b>skills</b>, <b>projects</b>, <b>education</b>, or how to <b>contact</b> him!";
+        }
+    </script>
+</body>
+</html>
